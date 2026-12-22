@@ -6,49 +6,6 @@
 
 ### Альтернативное ПО, управление и прошивка Яндекс Станции
 
-<p><img src="assets/meta-windows.svg" height="20" alt="Windows 10 / 11" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/meta-beta.svg" height="20" alt="Beta 2027" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="LICENSE"><img src="assets/meta-license.svg" height="20" alt="GNU GPLv3" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://t.me/ссылка_на_канал"><img src="assets/meta-telegram.svg" height="20" alt="Telegram" /></a></p>
+<p><a><img src="assets/meta-windows.svg" height="20" alt="Windows 10 / 11" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a><img src="assets/meta-beta.svg" height="20" alt="Beta 2027" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a><img src="assets/meta-license.svg" height="20" alt="GNU GPLv3" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://t.me/ссылка_на_канал"><img src="assets/meta-telegram.svg" height="20" alt="Telegram" /></a></p>
 
-</div>
-
-<br />
-
----
-
-**alice.lab** — легковесное десктопное приложение для Windows. Автопоиск Станции в локальной сети, доступ к системе, управление железом и работа с альтернативными прошивками в одном минималистичном интерфейсе.
-
-### Возможности
-
-* **Автопоиск по Wi-Fi** — мгновенное обнаружение Станции в сети без ручного ввода IP.
-* **Терминал и файлы** — встроенная консоль, системные логи, файловый менеджер и диагностика.
-* **Управление железом** — настройка LED-подсветки, экрана (часы и кастомная графика), микрофонов и модулей.
-* **Прошивка и бэкапы** — резервное копирование, восстановление системы и установка альтернативных прошивок.
-
-### Статус
-
-Проект в активной разработке. Первый публичный релиз (**Beta**) запланирован на **2027 год**.
-
-- [x] Архитектура и дизайн интерфейса
-- [ ] Автопоиск устройств и подключение по Wi-Fi
-- [ ] Встроенный терминал, логи и файловый менеджер
-- [ ] Управление подсветкой, экраном и модулями
-- [ ] Модуль резервного копирования и прошивки
-- [ ] Публичная бета-версия для Windows
-
-<br />
-
-<details>
-<summary>Системные требования и дисклеймер</summary>
-
-<br />
-
-* **ОС:** Windows 10 / Windows 11 (x64)
-* **Устройства:** Яндекс Станция Миди *(список будет расширяться)*
-* **Дисклеймер:** `alice.lab` — независимый проект, не связанный с компанией Яндекс. Все действия с прошивкой и системными файлами выполняются пользователем на свой страх и риск.
-
-</details>
-
----
-
-<div align="center">
-  <sub><a href="LICENSE">GNU GPLv3</a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/alicelab-dev">alicelab-dev</a></sub>
 </div>
