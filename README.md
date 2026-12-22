@@ -10,6 +10,6 @@
 
 <br /><br />
 
-<a href="#preview"><img src="assets/alice1-preview.png" alt="Интерфейс Alice.lab" width="100%" /></a>
+<a href="#preview"><img src="assets/alice1.png" alt="Интерфейс Alice.lab" width="100%" /></a>
 
 </div>
