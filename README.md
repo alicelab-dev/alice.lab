@@ -4,6 +4,10 @@
 
 <br /><br />
 
-<h3>Кастомизация, прошивка и полное управление Яндекс Станцией<br /><sub><a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="480" /></a></sub></h3>
+<h3>Глубокая кастомизация и полное управление Яндекс Станцией<br /><sub><a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="480" /></a></sub></h3>
+
+<br />
+
+<a href="https://t.me/ссылка_на_канал"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
 
 </div>
