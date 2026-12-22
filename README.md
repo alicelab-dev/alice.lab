@@ -6,7 +6,7 @@
 
 <h3>Глубокая кастомизация и полное управление Яндекс Станцией</h3>
 
-<a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="480" /></a>
+<sup><a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="480" /></a></sup>
 
 <br /><a href="https://t.me/alice_lab_app"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
 
