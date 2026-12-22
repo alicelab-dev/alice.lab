@@ -8,16 +8,19 @@
 
 <p>
   <a href="https://t.me/ссылка_на_канал">
-    <img src="https://img.shields.io/badge/Telegram-FFFFFF?style=for-the-badge&logo=telegram&logoColor=000000" alt="Telegram" />
+    <img src="https://cdn.simpleicons.org/telegram/ffffff" width="20" height="20" align="absmiddle" alt="Telegram" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="#о-проекте">
-    <img src="https://img.shields.io/badge/О_проекте-161b22?style=for-the-badge" alt="О проекте" />
+    <img src="https://api.iconify.design/lucide/terminal.svg?color=%23ffffff" width="20" height="20" align="absmiddle" alt="О проекте" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="#возможности">
-    <img src="https://img.shields.io/badge/Возможности-161b22?style=for-the-badge" alt="Возможности" />
+    <img src="https://api.iconify.design/lucide/sliders-horizontal.svg?color=%23ffffff" width="20" height="20" align="absmiddle" alt="Возможности" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="#статус-разработки">
-    <img src="https://img.shields.io/badge/Статус-161b22?style=for-the-badge" alt="Статус" />
+    <img src="https://api.iconify.design/lucide/clock.svg?color=%23ffffff" width="20" height="20" align="absmiddle" alt="Статус" />
   </a>
 </p>
 
