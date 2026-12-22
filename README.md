@@ -6,7 +6,7 @@
 
 ### Альтернативное ПО, управление и прошивка Яндекс Станции
 
-<sub>Windows 10 / 11 &nbsp;&nbsp;·&nbsp;&nbsp; Beta 2027 &nbsp;&nbsp;·&nbsp;&nbsp; GNU GPLv3 &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://t.me/ссылка_на_канал">Telegram ↗</a></sub>
+<p><img src="assets/meta-windows.svg" height="20" alt="Windows 10 / 11" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/meta-beta.svg" height="20" alt="Beta 2027" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="LICENSE"><img src="assets/meta-license.svg" height="20" alt="GNU GPLv3" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://t.me/ссылка_на_канал"><img src="assets/meta-telegram.svg" height="20" alt="Telegram" /></a></p>
 
 </div>
 
@@ -50,5 +50,5 @@
 ---
 
 <div align="center">
-  <sub><a href="LICENSE">GNU GPLv3</a> &nbsp;·&nbsp; <a href="https://github.com/alicelab-dev">alicelab-dev</a></sub>
+  <sub><a href="LICENSE">GNU GPLv3</a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/alicelab-dev">alicelab-dev</a></sub>
 </div>
