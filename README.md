@@ -2,18 +2,26 @@
 
 <img src="assets/1banner.png" alt="alice.lab" width="100%" />
 
-<br />
-<br />
+<br /><br />
 
 **Альтернативное ПО, управление и прошивка Яндекс Станции.**
 
 <p>
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-111111?style=flat-square&logo=windows11&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Статус-В%20разработке-111111?style=flat-square" alt="Status" />
-  <img src="https://img.shields.io/badge/Лицензия-GPLv3-111111?style=flat-square" alt="License" />
+  <a href="https://t.me/ссылка_на_канал">
+    <img src="https://img.shields.io/badge/Telegram-FFFFFF?style=for-the-badge&logo=telegram&logoColor=000000" alt="Telegram" />
+  </a>
+  <a href="#о-проекте">
+    <img src="https://img.shields.io/badge/О_проекте-161b22?style=for-the-badge" alt="О проекте" />
+  </a>
+  <a href="#возможности">
+    <img src="https://img.shields.io/badge/Возможности-161b22?style=for-the-badge" alt="Возможности" />
+  </a>
+  <a href="#статус-разработки">
+    <img src="https://img.shields.io/badge/Статус-161b22?style=for-the-badge" alt="Статус" />
+  </a>
 </p>
 
-[О проекте](#-о-проекте) · [Возможности](#-возможности) · [Статус разработки](#-статус-разработки) · [Telegram](https://t.me/ссылка_на_канал)
+<sub>Windows 10 / 11 &nbsp;·&nbsp; В разработке (Beta 2027) &nbsp;·&nbsp; GNU GPLv3</sub>
 
 </div>
 
@@ -78,5 +86,5 @@
 ---
 
 <div align="center">
-  <sub>Распространяется под лицензией <a href="LICENSE">GNU GPLv3</a> · <a href="https://github.com/alicelab-dev">alicelab-dev</a></sub>
+  <sub>Распространяется под лицензией <a href="LICENSE">GNU GPLv3</a> &nbsp;·&nbsp; <a href="https://github.com/alicelab-dev">alicelab-dev</a></sub>
 </div>
