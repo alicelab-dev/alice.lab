@@ -9,6 +9,7 @@
 
 <br /><br /><br />
 
-<a href="#preview"><img src="assets/alicelab.png" alt="Интерфейс Alice.lab" width="96%" /></a>
+<a href="#preview"><img src="assets/alice1.png" alt="Интерфейс Alice.lab" width="96%" /></a>
+
 
 </div>
