@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="20" viewBox="0 0 94 20">
   <g transform="translate(0, 3) scale(0.583333)">
     <path fill="#8b949e" fill-rule="evenodd" d="M8 2.2h8a0.9 0.9 0 0 1 0 1.8h-.5v5.6l4.7 9.9Q21.5 22 18.8 22H5.2Q2.5 22 3.8 19.5l4.7-9.9V4H8a0.9 0.9 0 0 1 0-1.8ZM10.4 4h3.2v5.8L15.8 14.4H8.2l2.2-4.6V4Z" />
   </g>
-  <text x="18" y="14.5" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, &#39;Noto Sans&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Beta 2027</text>
+  <text x="18" y="14.5" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, &#39;Noto Sans&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Beta in 2027</text>
 </svg>
