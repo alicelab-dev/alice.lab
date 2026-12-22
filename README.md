@@ -8,6 +8,6 @@
 
 <p><a href="#divider"><img src="assets/divider.svg" width="480" align="middle" alt="" /></a></p>
 
-<a href="https://t.me/ссылка_на_канал"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
+<a href="https://t.me/alice_lab_app"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
 
 </div>
