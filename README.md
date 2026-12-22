@@ -6,6 +6,6 @@
 
 ### Альтернативное ПО, управление и прошивка Яндекс Станции
 
-<a><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="520" /></a>
+<a><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="440" /></a>
 
 </div>
