@@ -10,8 +10,6 @@
 
 <hr />
 
-<br /><br /><br />
-
-<a href="https://t.me/alice_lab_app"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
+<br /><a href="https://t.me/alice_lab_app"><img src="assets/btn-tg.png" height="40" alt="Telegram-канал" /></a>
 
 </div>
