@@ -4,8 +4,6 @@
 
 <br /><br />
 
-### Кастомизация и полное управление Яндекс Станцией
-
-<a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="380" /></a>
+<h3>Кастомизация и полное управление Яндекс Станцией<br /><a href="#meta"><img src="assets/meta-row.png" alt="Windows 10 / 11 · Beta in 2027 · GNU GPLv3" width="410" /></a></h3>
 
 </div>
